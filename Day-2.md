@@ -1,9 +1,9 @@
 # James ->
 yesterday:
 
-today:
+today: Assigned the tasks for this week.
 
-obstacles:
+obstacles: teammate where not present.
 
 
 # Paul ->
