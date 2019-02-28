@@ -1,7 +1,7 @@
 # James ->
 yesterday:
 
-today: Assigned the tasks for this week. and started research on the teensy
+today: 
 
 obstacles: teammate where not present.
 
