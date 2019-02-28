@@ -7,9 +7,9 @@ obstacles: teammates where not present.
 
 
 # Paul ->
-yesterday:
+yesterday: brainstormed key-switches
 
-today:
+today: did Nothing
 
 obstacles:
 
