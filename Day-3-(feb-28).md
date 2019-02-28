@@ -1,4 +1,4 @@
-# scrum minutes
+# Scrum Minutes
 
 ## James ->
 Since last: wrote a sketch that will send keyboard output to computer when a button is pressed
@@ -27,3 +27,4 @@ obstacles:
 
 - This week no major milestones have been completed. 
 - we need to focus on acquiring materials so that we can actually work
+- attendance is a problem 
