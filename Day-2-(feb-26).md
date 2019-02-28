@@ -1,21 +1,21 @@
 # James ->
-yesterday: researched the teensy arduino
+Yesterday: Researched the Teensy Arduino
 
-today: write a sketch for the teensy arduino that takes button input and gives keyboard output
+Today: Write a sketch for the Teensy Arduino that takes button input and gives keyboard output.
 
-obstacles: teammates where not present.
+Obstacles: Teammates were not present.
 
 
 # Paul ->
-yesterday: brainstormed key-switches
+Yesterday: Brainstormed key-switches and controller layout. 
 
-today: did Nothing
+Today: Nothing
 
-obstacles:
+Obstacles:
 
 # Nathan ->
-yesterday: brainstormed dimensions
+Yesterday: Brainstormed dimensions, addressed concerns of key switch sizes.
 
-today: researched modeling in CADD(fusion 360)
+Today: Researched modeling in CADD(fusion 360)
 
-obstacles:
+Obstacles:
