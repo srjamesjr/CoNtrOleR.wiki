@@ -1,7 +1,7 @@
 James ->
 yesterday: Nothing, it was our first day
 
-today:
+today: Assigned the tasks for this week. and started research on the teensy
 
 obstacles:  Nothing, it was our first day
 
