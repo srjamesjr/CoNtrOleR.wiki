@@ -1,1 +1,0 @@
-there are no scrum minutes for day 1
