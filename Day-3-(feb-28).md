@@ -1,5 +1,5 @@
 James ->
-yesterday:
+yesterday: researched the teensy arduino
 
 today: 
 
