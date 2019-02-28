@@ -23,7 +23,7 @@ obstacles:
 
 
 
-#Sprint review
+# Sprint review
 
--This week no major milestones have been completed. 
--we need to focus on acquiring materials so that we can actually work
+- This week no major milestones have been completed. 
+- we need to focus on acquiring materials so that we can actually work
