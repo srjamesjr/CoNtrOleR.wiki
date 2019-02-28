@@ -3,7 +3,7 @@ yesterday: researched the teensy arduino
 
 today: write a sketch for the teensy arduino that takes button input and gives keyboard output
 
-obstacles: teammate where not present.
+obstacles: teammates where not present.
 
 
 # Paul ->
@@ -14,8 +14,8 @@ today:
 obstacles:
 
 # Nathan ->
-yesterday:
+yesterday: brainstormed dimensions
 
-today:
+today: researched modeling in CADD(fusion 360) 
 
 obstacles:
