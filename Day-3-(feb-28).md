@@ -28,4 +28,8 @@ obstacles:
 - This week no major milestones have been completed. 
 - we need to focus on acquiring materials so that we can actually work
 - attendance is a problem 
-- 
+- We are working on this.
+- Brian has Arduino Leonardo’s that will be useful for testing the software and circuit.
+- When designing the 3D model of the controller, it may be useful to make the seams flat, attaching the grips as a 
+  separate component. 
+- Have a working prototype for next week, something that can be held and does something.
