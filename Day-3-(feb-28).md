@@ -8,16 +8,16 @@ Till Next: working with the team to decide layouts. find places where we can buy
 obstacles: we do not have the arduino we want to use so i can't confirm the program is exact
 
 ## Paul ->
-yesterday:
+Since last:
 
-today: working with the team to decide layouts. and Sprint review
+Till Next: working with the team to decide layouts. and Sprint review
 
 obstacles: 
 
 ## Nathan ->
-yesterday: researched CADD
+Since last: created a test model based on a PS2 controller as a learning model
 
-today: working with the team to decide layouts. and Sprint review
+Till Next: working with the team to decide layouts. and Sprint review
 
 obstacles: 
 
