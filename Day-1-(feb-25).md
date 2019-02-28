@@ -8,13 +8,13 @@ obstacles:  Nothing, it was our first day
 # Paul ->
 yesterday: Nothing, it was our first day
 
-today:
+today: discuses the shape of the controller, it's dimensions and how the internals will be organised
 
-obstacles: Nothing, it was our first day
+obstacles: James did not show up
 
 # Nathan ->
 yesterday: Nothing, it was our first day
 
-today:
+today: discuses the shape of the controller, it's dimensions and how the internals will be organised
 
-obstacles: Nothing, it was our first day
+obstacles: James did not show up
