@@ -1,20 +1,20 @@
 # James ->
-yesterday: Nothing, it was our first day
+Yesterday: Nothing, it was our first day.
 
-today: Assigned the tasks for this week. and started research on the teensy
+Today: Assigned the tasks for this week. and started research on the Teensy Arduino.
 
-obstacles:  Nothing, it was our first day
+Obstacles: Nothing, it was our first day.
 
 # Paul ->
-yesterday: Nothing, it was our first day
+Yesterday: Nothing, it was our first day.
 
-today: discuses the shape of the controller, it's dimensions and how the internals will be organised. order some parts.
+Today: Discussed the shape of the controller, its dimensions and how the internals will be organised. order some parts.
 
-obstacles: James did not show up
+Obstacles: James did not show up.
 
 # Nathan ->
-yesterday: Nothing, it was our first day
+Yesterday: Nothing, it was our first day.
 
-today: discuses the shape of the controller, it's dimensions and how the internals will be organised
+Today: discussed the shape of the controller, it's dimensions and how the internals will be organised.
 
 obstacles: James did not show up
