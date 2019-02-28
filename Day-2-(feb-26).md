@@ -1,7 +1,7 @@
 # James ->
-yesterday:
+yesterday: researched the teensy arduino
 
-today: 
+today: write a sketch for the teensy arduino that takes button input and gives keyboard output
 
 obstacles: teammate where not present.
 
