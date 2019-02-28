@@ -16,6 +16,6 @@ obstacles:
 # Nathan ->
 yesterday: brainstormed dimensions
 
-today: researched modeling in CADD(fusion 360) 
+today: researched modeling in CADD(fusion 360)
 
 obstacles:
