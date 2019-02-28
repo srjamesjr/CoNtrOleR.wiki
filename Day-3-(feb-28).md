@@ -1,4 +1,4 @@
-#scrum minutes
+# scrum minutes
 
 ## James ->
 Since last: wrote a sketch that will send keyboard output to computer when a button is pressed
@@ -10,16 +10,20 @@ obstacles: we do not have the arduino we want to use so i can't confirm the prog
 ## Paul ->
 yesterday:
 
-today:
+today: working with the team to decide layouts. and Sprint review
 
-obstacles:
+obstacles: 
 
 ## Nathan ->
-yesterday:
+yesterday: researched CADD
 
-today:
+today: working with the team to decide layouts. and Sprint review
 
-obstacles:
+obstacles: 
+
+
 
 #Sprint review
 
+-This week no major milestones have been completed. 
+-we need to focus on acquiring materials so that we can actually work
