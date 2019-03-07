@@ -21,7 +21,7 @@ Before next meeting: recover from injury
 
 obstacles: injured
 
-#Project Status Report (242) (12) (36) | (total) (week 1) (week 2)
+#Project Status Report (242, total) (12, week 1) (36, week 2)
 
     This was week was far more productive then our first. We spent hours modeling the controller in clay, stressing over small details. we've also created the orCAD schematic and an updated breadboard prototype. 
 
