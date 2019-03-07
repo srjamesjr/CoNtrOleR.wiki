@@ -23,9 +23,9 @@ obstacles: injured
 
 #Project Status Report (242, total) (12, week 1) (36, week 2)
 
-    This was week was far more productive then our first. We spent hours modeling the controller in clay, stressing over small details. we've also created the orCAD schematic and an updated breadboard prototype. 
+This was week was far more productive then our first. We spent hours modeling the controller in clay, stressing over small details. we've also created the orCAD schematic and an updated breadboard prototype. 
 
-    The biggest milestone we've completed this week is the Clay models shape. we've also completed a smaller milestone in the computer detecting the Arduino as a analog controller(buttons and analog) from the breadboard prototype. And a schematic that passed a design rules check
+The biggest milestone we've completed this week is the Clay models shape. we've also completed a smaller milestone in the computer detecting the Arduino as a analog controller(buttons and analog) from the breadboard prototype. And a schematic that passed a design rules check
 
 ### all tasks attempted this week were completed
 -orCAD schematic
@@ -45,13 +45,13 @@ obstacles: injured
 
 ## discussion
 
-    This week we got a lot of work done. Our velocity was 2.9x greater than our first week. This is because a lot of our tasks required materials we didn't have, limiting productivity. 
+This week we got a lot of work done. Our velocity was 2.9x greater than our first week. This is because a lot of our tasks required materials we didn't have, limiting productivity. 
 
-    Currently there is not much slowing us down, however the Arduino Teensy has not arrived yet and likely will not be here until mid-way through next week. Some changes to the code will be made to fit the Teensy because it has its own library. Paul was inconvenienced by the closure Monday morning because the schematic, footprints and PCB design are things that can only be done on those computers. 
+Currently there is not much slowing us down, however the Arduino Teensy has not arrived yet and likely will not be here until mid-way through next week. Some changes to the code will be made to fit the Teensy because it has its own library. Paul was inconvenienced by the closure Monday morning because the schematic, footprints and PCB design are things that can only be done on those computers. 
 
-    The group can improve by being more consistent with our meetings and schedules. We had better attendance this week, the missed time was due to cancellations and injury. Next week should see a bigger improvement.
+The group can improve by being more consistent with our meetings and schedules. We had better attendance this week, the missed time was due to cancellations and injury. Next week should see a bigger improvement.
 
-    We have been making on-the-fly adjustments to the plan, finding that doing some tasks in a different order made it possible to either eliminate an unnecessary task or to reduce redundancy in tasks.
+We have been making on-the-fly adjustments to the plan, finding that doing some tasks in a different order made it possible to either eliminate an unnecessary task or to reduce redundancy in tasks.
 
 
 Tasks for next week:
