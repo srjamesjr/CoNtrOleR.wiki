@@ -1,7 +1,7 @@
 # Scrum Minutes
 
 ## James ->
-Since last meeting: Created a program that can read a button and analog input and show the computer a game controller. helped Model the controller in clay
+Since last meeting: Created a program that can read a button and analog input and show the computer a game controller. helped Model the controller in clay. soldered the pins of a analog to a board
 
 Before next meeting: Clean up the program and add all the buttons, add both analog sticks(the second one is done differently) 
 
