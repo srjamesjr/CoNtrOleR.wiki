@@ -1,5 +1,5 @@
 # James ->
-Since last meeting: 
+Since last meeting: Figured out how Hat switch works. wrote the code for the left side of the hat switch
 
 Before next meeting:
 
