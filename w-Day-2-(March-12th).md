@@ -1,6 +1,7 @@
 # James ->
 Since last meeting: Figured out how Hat switch works. wrote the code for the analog stick to act as a hat switch. found an update to the library that allows for multiple joystick
-https://github.com/MHeironimus/ArduinoJoystickLibrary/tree/version-2.0
+https://github.com/MHeironimus/ArduinoJoystickLibrary/tree/version-2.0 
+
 Before next meeting:
 
 Obstacles: Still no Teensy Arduino
