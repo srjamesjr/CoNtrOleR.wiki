@@ -1,8 +1,8 @@
 goal statement
 
-<p>Our goal is to crate a USB game controller for PC. This game controller has feel and build quality as it's number one priority. Being sturdy, tough, comfortable grip, balanced weighting, satisfying low delay key presses, key mapping. An overall high quality product.   <p>
+<p>Our goal is to crate a USB game controller for PC. This game controller has feel and build quality as it's number one priority. Being sturdy, tough, comfortable grip, balanced weighting, satisfying low delay key presses, key mapping. An overall high quality product.   </p>
 
-To achieve comfort we plan on carefully sculpting a handle and body that will hug the hand, and provide a shape that distributes the weight.   
+<em>To achieve comfort we plan on carefully sculpting a handle and body that will hug the hand, and provide a shape that distributes the weight.   </em>
 
 To achieve sturdiness we plan on carving a 3D model based on the sculpture out of wood and sanding it to perfection. making sure that there is little excess room inside the chassis giving it a hearty feel. A finish will be applied at the end.   
 
