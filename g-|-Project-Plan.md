@@ -1,4 +1,4 @@
-goal statement
+## goal statement
 
 &nbsp;&nbsp;&nbsp;&nbsp;Our goal is to crate a USB game controller for PC. This game controller has feel and build quality as it's number one priority. Being sturdy, tough, comfortable grip, balanced weighting, satisfying low delay key presses, key mapping. An overall high quality product.   
 
