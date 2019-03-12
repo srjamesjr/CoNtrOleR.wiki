@@ -7,14 +7,14 @@ Before next meeting:
 Obstacles: Still no Teensy Arduino
 
 # Paul ->
-Since last meeting: 
+Since last meeting: desoldered 
 
 Before next meeting: 
 
 Obstacles:
 
 # Nathan ->
-Since last meeting:
+Since last meeting: modeled a handle prototype from the dimensions of the clay model 
 
 Before next meeting: 
 
