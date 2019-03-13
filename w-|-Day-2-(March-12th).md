@@ -9,7 +9,7 @@ Obstacles: Still no Teensy Arduino
 # Paul ->
 Since last meeting: desoldered 
 
-Before next meeting: 
+Before next meeting: finished the schematic. Made a resister, 10-pin header, and a key switch pad stack 
 
 Obstacles:
 
