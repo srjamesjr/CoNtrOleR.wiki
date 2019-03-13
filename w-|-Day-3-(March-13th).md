@@ -1,14 +1,14 @@
 # James ->
 Since last meeting: 
 
-Before next meeting:
+Before next meeting: Discovered that Analog pins on Leo if no connect they match the analog single of the pin above. The Leonardo now has 2 analog, 
 
 Obstacles: 
 
 # Paul ->
-Since last meeting: 
+Since last meeting: finished schematic. created footprints
 
-Before next meeting: 
+Before next meeting: desolder more key switches. prepare the schematic for manufacturing. create pad stacks
 
 Obstacles:
 
