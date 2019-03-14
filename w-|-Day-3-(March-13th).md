@@ -7,11 +7,11 @@ updated the main github for organisation
 Obstacles: 
 
 # Paul ->
-Since last meeting: finished schematic. created footprints
+Since last meeting: finished schematic. started footprints
 
-Before next meeting: desolder more key switches. prepare the schematic for manufacturing. create pad stacks
+Before next meeting: De-solder more key switches. Create more pad stacks, work on footprints.
 
-Obstacles:
+Obstacles: Cherry MX datasheet is not exhaustive in its dimensions, exact placement of pins is not known.
 
 # Nathan ->
 Since last meeting: Started working on a new grip that's easier to attach to the body.
