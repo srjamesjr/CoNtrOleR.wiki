@@ -16,6 +16,6 @@ Obstacles:
 # Nathan ->
 Since last meeting: modeled a handle prototype from the dimensions of the clay model 
 
-Before next meeting: 
+Before next meeting: troubleshoot issues regarding how the grip will attach to the body
 
 Obstacles:
