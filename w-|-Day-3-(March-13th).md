@@ -1,8 +1,13 @@
 # James ->
 Since last meeting: 
 
-Before next meeting: Discovered that Analog pins on Leo if no connect they match the analog single of the pin above. The Leonardo now has 2 analog, 
-updated the main github for organisation
+Before next meeting: 
+Converted the previous 1 analog sticks, 1 hat switch into 2 analog sticks
+Laid out how our perf-board prototype will be done
+A lot of work on the project plan
+Wrote this daily journal
+Cleaned up the files on GitHub
+
 
 Obstacles: 
 
