@@ -7,9 +7,9 @@ Before next meeting:start the project plan
 Obstacles: Still no Teensy Arduino
 
 # Paul ->
-Since last meeting: desoldered 
+Since last meeting: De-soldered key switches 
 
-Before next meeting: finished the schematic. Made a resister, 10-pin header, and a key switch pad stack 
+Before next meeting: Finish the schematic. make resistor footprint, make 10-pin header footprint and key switch pad stacks. 
 
 Obstacles:
 
