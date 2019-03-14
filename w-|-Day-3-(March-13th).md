@@ -13,8 +13,8 @@ Before next meeting: desolder more key switches. prepare the schematic for manuf
 Obstacles:
 
 # Nathan ->
-Since last meeting:
+Since last meeting: Started working on a new grip that's easier to attach to the body.
 
-Before next meeting: 
+Before next meeting: Make a good "proof of concept" model.
 
 Obstacles:
