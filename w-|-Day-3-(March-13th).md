@@ -2,6 +2,7 @@
 Since last meeting: 
 
 Before next meeting: Discovered that Analog pins on Leo if no connect they match the analog single of the pin above. The Leonardo now has 2 analog, 
+updated the main github for organisation
 
 Obstacles: 
 
