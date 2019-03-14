@@ -2,6 +2,12 @@
 Since last meeting: 
 
 Before next meeting:
+Sprint review
+Converted what was 2 analog sticks each on their own controller to 2 joysticks on one controller 
+Assign next week’s tasks
+Cleaned up old code
+Finished project plan
+
 
 Obstacles: 
 
