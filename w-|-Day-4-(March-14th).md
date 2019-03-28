@@ -19,8 +19,8 @@ Before next meeting: Drill holes into perf board for key switches. Solder compon
 Obstacles:
 
 # Nathan ->
-Since last meeting:
+Since last meeting: Created a fully sculpted controller model (not to scale & without buttons. There was an issue regarding a "G1 discontinuity" that prevented me from converting the model into a regular body from a sculpt. I manually re-shaped the faces that were caused the problems and it converted fine.  
 
-Before next meeting: 
+Before next meeting: Get the body split into two halves 
 
-Obstacles:
+Obstacles: There was an issue regarding a "G1 discontinuity" that prevented me from converting the model into a regular body from a sculpt.
